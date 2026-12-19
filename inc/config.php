@@ -8,12 +8,12 @@
  */
 
 $config['database']['type'] = 'mysqli';
-$config['database']['database'] = 'db_ba20';
+$config['database']['database'] = 'db_bamybb';
 $config['database']['table_prefix'] = 'mybb_';
 
 $config['database']['hostname'] = 'localhost';
-$config['database']['username'] = 'db_bauser';
-$config['database']['password'] = 'y9m+wSR4PVeZCaXL';
+$config['database']['username'] = 'db_bamybb';
+$config['database']['password'] = '18ZXvXzyhzgf2z@#';
 
 /**
  * Admin CP directory
